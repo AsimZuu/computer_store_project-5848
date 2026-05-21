@@ -1,0 +1,11 @@
+/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Domain/bin/Debug/net10.0/ComputerStore.Domain.deps.json
+/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Domain/bin/Debug/net10.0/ComputerStore.Domain.dll
+/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Domain/bin/Debug/net10.0/ComputerStore.Domain.pdb
+/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Domain/obj/Debug/net10.0/ComputerStore.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Domain/obj/Debug/net10.0/ComputerStore.Domain.AssemblyInfoInputs.cache
+/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Domain/obj/Debug/net10.0/ComputerStore.Domain.AssemblyInfo.cs
+/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Domain/obj/Debug/net10.0/ComputerStore.Domain.csproj.CoreCompileInputs.cache
+/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Domain/obj/Debug/net10.0/ComputerStore.Domain.dll
+/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Domain/obj/Debug/net10.0/refint/ComputerStore.Domain.dll
+/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Domain/obj/Debug/net10.0/ComputerStore.Domain.pdb
+/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Domain/obj/Debug/net10.0/ref/ComputerStore.Domain.dll
