@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ComputerStore.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2fe5e9d1a43eeaad2fc21ec95b3d8a09f6e7c6f1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+37642535a79e25bb7707ed53d68bac5fc6c622c3")]
 [assembly: System.Reflection.AssemblyProductAttribute("ComputerStore.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ComputerStore.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -11,7 +11,7 @@ public class CreateProductDto
     
     [Required(ErrorMessage = "Price is required.")]
     [Range(0.01, double.MaxValue, ErrorMessage = "Price must be greater than zero.")]
-    public decimal Price { get; set; }
+    public double Price { get; set; }
     
     public int Quantity { get; set; }
     
