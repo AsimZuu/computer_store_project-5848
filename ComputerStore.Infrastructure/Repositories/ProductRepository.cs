@@ -13,14 +13,20 @@ public class ProductRepository : IProductRepository
         _context = context;
     }
 
-    public async Task<IEnumerable<Product>> GetAllAsync() => 
-        await _context.Products.Include(p => p.Categories).ToListAsync();
+    public async Task<IEnumerable<Product>> GetAllAsync()
+    {
+        return await _context.Products.Include(p => p.Categories).ToListAsync();
+    }
 
-    public async Task<Product?> GetByIdAsync(int id) => 
-        await _context.Products.Include(p => p.Categories).FirstOrDefaultAsync(p => p.Id == id);
-
-    public async Task<Product?> GetByNameAsync(string name) => 
-        await _context.Products.Include(p => p.Categories).FirstOrDefaultAsync(p => p.Name == name);
+    public async Task<Product?> GetByIdAsync(int id)
+    {
+        return await _context.Products.Include(p => p.Categories).FirstOrDefaultAsync(p => p.Id == id);
+    }
+    
+    public async Task<Product?> GetByNameAsync(string name)
+    {
+        return await _context.Products.Include(p => p.Categories).FirstOrDefaultAsync(p => p.Name == name);
+    }
 
     public async Task AddAsync(Product product)
     {
