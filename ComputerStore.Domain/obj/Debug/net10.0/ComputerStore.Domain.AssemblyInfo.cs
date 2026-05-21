@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ComputerStore.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+11e6309c5162026e85fb05ef4e50eb78603bbe30")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2fe5e9d1a43eeaad2fc21ec95b3d8a09f6e7c6f1")]
 [assembly: System.Reflection.AssemblyProductAttribute("ComputerStore.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ComputerStore.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,3 +1,4 @@
+using ComputerStore.Application;
 using ComputerStore.Infrastructure;
 using Microsoft.EntityFrameworkCore;
 
@@ -13,7 +14,11 @@ builder.Services.AddSwaggerGen();
 // Configure Entity Framework Core with SQL Server
 builder.Services.AddDbContext<ComputerStoreDbContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
+
+// Wire up our Clean Architecture Layers
 builder.Services.AddInfrastructureServices();
+builder.Services.AddApplicationServices();
+
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.

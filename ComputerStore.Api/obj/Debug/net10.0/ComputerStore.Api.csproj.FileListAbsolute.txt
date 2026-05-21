@@ -7,7 +7,6 @@
 /home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Api/bin/Debug/net10.0/ComputerStore.Api.dll
 /home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Api/bin/Debug/net10.0/ComputerStore.Api.pdb
 /home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Api/bin/Debug/net10.0/AutoMapper.dll
-/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Api/bin/Debug/net10.0/AutoMapper.Extensions.Microsoft.DependencyInjection.dll
 /home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Api/bin/Debug/net10.0/Azure.Core.dll
 /home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Api/bin/Debug/net10.0/Azure.Identity.dll
 /home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Api/bin/Debug/net10.0/Humanizer.dll
@@ -41,6 +40,9 @@
 /home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Api/bin/Debug/net10.0/Microsoft.VisualStudio.SolutionPersistence.dll
 /home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Api/bin/Debug/net10.0/Mono.TextTemplating.dll
 /home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Api/bin/Debug/net10.0/Newtonsoft.Json.dll
+/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Api/bin/Debug/net10.0/Swashbuckle.AspNetCore.Swagger.dll
+/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Api/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Api/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerUI.dll
 /home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Api/bin/Debug/net10.0/System.ClientModel.dll
 /home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Api/bin/Debug/net10.0/System.CodeDom.dll
 /home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Api/bin/Debug/net10.0/System.Composition.AttributedModel.dll
@@ -164,6 +166,3 @@
 /home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Api/obj/Debug/net10.0/ComputerStore.Api.pdb
 /home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Api/obj/Debug/net10.0/ComputerStore.Api.genruntimeconfig.cache
 /home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Api/obj/Debug/net10.0/ref/ComputerStore.Api.dll
-/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Api/bin/Debug/net10.0/Swashbuckle.AspNetCore.Swagger.dll
-/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Api/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerGen.dll
-/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Api/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerUI.dll

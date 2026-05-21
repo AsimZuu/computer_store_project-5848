@@ -1,4 +1,4 @@
-using System.Reflection;
+using ComputerStore.Application.Mappings;
 using ComputerStore.Application.Services.Implementations;
 using ComputerStore.Application.Services.Interfaces;
 using Microsoft.Extensions.DependencyInjection;
@@ -9,11 +9,15 @@ public static class DependencyInjection
 {
     public static IServiceCollection AddApplicationServices(this IServiceCollection services)
     {
-        // Register AutoMapper
-        services.AddAutoMapper(Assembly.GetExecutingAssembly());
+        // Give the compiler exactly the Action block it is asking for!
+        services.AddAutoMapper(cfg => 
+        {
+            cfg.AddProfile<MappingProfile>();
+        });
 
         // Register Services
         services.AddScoped<ICategoryService, CategoryService>();
+        services.AddScoped<IProductService, ProductService>();
 
         return services;
     }

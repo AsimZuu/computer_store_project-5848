@@ -1,3 +1,8 @@
+/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Infrastructure/obj/Debug/net10.0/ComputerStore.Infrastructure.csproj.AssemblyReference.cache
+/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Infrastructure/obj/Debug/net10.0/ComputerStore.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Infrastructure/obj/Debug/net10.0/ComputerStore.Infrastructure.AssemblyInfoInputs.cache
+/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Infrastructure/obj/Debug/net10.0/ComputerStore.Infrastructure.AssemblyInfo.cs
+/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Infrastructure/obj/Debug/net10.0/ComputerStore.Infrastructure.csproj.CoreCompileInputs.cache
 /home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Infrastructure/bin/Debug/net10.0/ComputerStore.Infrastructure.deps.json
 /home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Infrastructure/bin/Debug/net10.0/ComputerStore.Infrastructure.runtimeconfig.json
 /home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Infrastructure/bin/Debug/net10.0/ComputerStore.Infrastructure.dll
@@ -6,11 +11,6 @@
 /home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Infrastructure/bin/Debug/net10.0/ComputerStore.Domain.dll
 /home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Infrastructure/bin/Debug/net10.0/ComputerStore.Application.pdb
 /home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Infrastructure/bin/Debug/net10.0/ComputerStore.Domain.pdb
-/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Infrastructure/obj/Debug/net10.0/ComputerStore.Infrastructure.csproj.AssemblyReference.cache
-/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Infrastructure/obj/Debug/net10.0/ComputerStore.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
-/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Infrastructure/obj/Debug/net10.0/ComputerStore.Infrastructure.AssemblyInfoInputs.cache
-/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Infrastructure/obj/Debug/net10.0/ComputerStore.Infrastructure.AssemblyInfo.cs
-/home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Infrastructure/obj/Debug/net10.0/ComputerStore.Infrastructure.csproj.CoreCompileInputs.cache
 /home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Infrastructure/obj/Debug/net10.0/Computer.06E59C20.Up2Date
 /home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Infrastructure/obj/Debug/net10.0/ComputerStore.Infrastructure.dll
 /home/az/Programming/c#/project/computer_store_project-5848/ComputerStore.Infrastructure/obj/Debug/net10.0/refint/ComputerStore.Infrastructure.dll
