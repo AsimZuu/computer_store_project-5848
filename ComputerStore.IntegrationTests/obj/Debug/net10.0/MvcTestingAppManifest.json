@@ -1,0 +1,6 @@
+{
+  "ComputerStore.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/home\/az\/Programming\/c#\/project\/computer_store_project-5848\/ComputerStore.Api",
+  "ComputerStore.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/home\/az\/Programming\/c#\/project\/computer_store_project-5848\/ComputerStore.Application",
+  "ComputerStore.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/home\/az\/Programming\/c#\/project\/computer_store_project-5848\/ComputerStore.Domain",
+  "ComputerStore.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/home\/az\/Programming\/c#\/project\/computer_store_project-5848\/ComputerStore.Infrastructure"
+}
