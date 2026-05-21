@@ -19,4 +19,10 @@
     <Using Include="Xunit" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\ComputerStore.Application\ComputerStore.Application.csproj" />
+    <ProjectReference Include="..\ComputerStore.Domain\ComputerStore.Domain.csproj" />
+    <ProjectReference Include="..\ComputerStore.Api\ComputerStore.Api.csproj" />
+  </ItemGroup>
+
 </Project>
