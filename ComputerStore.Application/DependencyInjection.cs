@@ -18,6 +18,7 @@ public static class DependencyInjection
         services.AddScoped<IProductService, ProductService>();
         services.AddScoped<IBasketService, BasketService>(); // Added Basket
 
+        services.AddScoped<IStockImportService, StockImportService>();
         return services;
     }
 }
